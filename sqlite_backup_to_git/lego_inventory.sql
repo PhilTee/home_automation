@@ -63,7 +63,10 @@ INSERT INTO lego_sets VALUES(51,'MSAI validation','Security',414641,1,NULL,NULL,
 INSERT INTO lego_sets VALUES(52,'MSAI-CVE66066-f54936c6b1','Security',218360,1,NULL,NULL,'MSAI-CVE66066-f54936c6b1','2026-10-27 13:57:38.443996','2026-10-27 13:57:38.496224',9);
 INSERT INTO lego_sets VALUES(53,'Amusement Park Space Ride','Friends New',41128,0,'https://www.lego.com/cdn/product-assets/product.img.pri/41128_Prod.jpg','https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6167008.pdf','No icecreams, Olivia, or dollar bill','2026-11-11 09:30:28.735027','2026-11-11 09:30:33.428098',4);
 INSERT INTO lego_sets VALUES(54,'Buzz & Woody’s Carnival Mania!','Toy Story',10770,2,'https://www.lego.com/cdn/product-assets/product.img.pri/10770_prod.jpg','https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6278828.pdf',replace(replace('Very incomplete. Green cone missing from shooting gallery. Small icecreams missing from roof of parlour, and maybe a transparent screen, along with spoon.\r\nNot found octopus, 2x cars, cannon, crate, ammo, or any characters.','\r',char(13)),'\n',char(10)),'2026-11-11 11:27:10.216766','2026-11-11 11:27:15.425465',7);
-INSERT INTO lego_sets VALUES(55,'Olivia''s Cupcake Café','Friends New',41366,2,'https://www.lego.com/cdn/product-assets/product.img.pri/41366_Prod.jpg','https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6262673.pdf','Missing vending machine, a white mug and one character (black hair, skirt)','2026-11-11 11:51:00.454766','2026-11-11 11:51:05.917345',4);
+INSERT INTO lego_sets VALUES(55,'Olivia''s Cupcake Café','Friends New',41366,0,'https://www.lego.com/cdn/product-assets/product.img.pri/41366_Prod.jpg','https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6262673.pdf','Missing vending machine, a white mug and one character (black hair, skirt)','2026-11-11 11:51:00.454766','2026-11-27 13:52:30.247792',4);
+INSERT INTO lego_sets VALUES(56,'Hot Chocolate Stand','LEGO® Other',40776,-1,'https://www.lego.com/cdn/product-assets/product.img.pri/40776_Prod.png','https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6609646.pdf','','2026-11-27 10:27:40.135495','2026-11-27 10:27:40.135495',7);
+INSERT INTO lego_sets VALUES(57,'Amusement Park Arcade','Friends New',41127,0,'https://www.lego.com/cdn/product-assets/product.img.pri/41127_Prod.jpg','https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6167211.pdf','Projectiles missing, also the minidoll and ticket.','2026-11-27 13:32:21.555566','2026-11-27 13:40:44.902112',7);
+INSERT INTO lego_sets VALUES(58,'Amusement Park Bumper Cars','Friends New',41133,-1,'https://www.lego.com/cdn/product-assets/product.img.pri/41133_Prod.jpg','https://www.lego.com/cdn/product-assets/product.bi.core.pdf/6165421.pdf','1 pink and 1 white candyflosses, minidolls, and loudhailer missing','2026-11-27 13:42:50.016857','2026-11-27 13:45:53.222155',7);
 CREATE TABLE IF NOT EXISTS "active_storage_blobs" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "key" varchar NOT NULL, "filename" varchar NOT NULL, "content_type" varchar, "metadata" text, "service_name" varchar NOT NULL, "byte_size" bigint NOT NULL, "checksum" varchar, "created_at" datetime(6) NOT NULL);
 INSERT INTO active_storage_blobs VALUES(1,'oey0ayimeu465cngmxpmtd99m37x','70316_01.jpg','image/jpeg','{"identified":true,"analyzed":true}','local',4798561,'FrTtRl9oyPjGXdOa2zjwFA==','2026-09-07 19:59:22.476523');
 INSERT INTO active_storage_blobs VALUES(2,'myoai58iid5ir7d6dm1ja9o5eo0k','70316_02.jpg','image/jpeg','{"identified":true,"analyzed":true}','local',4957630,'4n7iUGNB39CgMzfFkn+RoQ==','2026-09-07 19:59:22.499050');
@@ -79,6 +82,8 @@ INSERT INTO active_storage_blobs VALUES(13,'uoiqcpf2m3maxujxc4x025h29ei6','10770
 INSERT INTO active_storage_blobs VALUES(14,'xm568n8fr4wdzekhbn2v2zohafni','10770_03.jpg','image/jpeg','{"identified":true,"analyzed":true}','local',4027834,'zslsHpvuF+/wqyrLTq7QbA==','2026-11-11 11:27:10.306341');
 INSERT INTO active_storage_blobs VALUES(15,'iswk2nr2jsi5dpwuvy19p8vzgl12','41366_01.jpg','image/jpeg','{"identified":true}','local',4981985,'Ubi1c28sV1Zm4r6WXWOdtg==','2026-11-11 11:51:00.698264');
 INSERT INTO active_storage_blobs VALUES(16,'qalv1bm8hksakjnpp9k6xt82yxtd','41366_02.jpg','image/jpeg','{"identified":true,"analyzed":true}','local',4520886,'Hk7ivFsDf3idGrsvXmvbpA==','2026-11-11 11:51:00.721453');
+INSERT INTO active_storage_blobs VALUES(17,'hzgyr3jcpnf2w0y3q1h2r8zipgys','41127_01.jpg','image/jpeg','{"identified":true,"analyzed":true}','local',5145676,'ENThnlKJRJ29lWXTfgzDfg==','2026-11-27 13:32:36.453083');
+INSERT INTO active_storage_blobs VALUES(18,'zvalsr5v03t0wa53t90wcc4uc0kr','41133_01.jpg','image/jpeg','{"identified":true,"analyzed":true}','local',5084745,'AzvoyxvRzwbl5Uuu8599pw==','2026-11-27 13:42:50.220087');
 CREATE TABLE IF NOT EXISTS "active_storage_attachments" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "name" varchar NOT NULL, "record_type" varchar NOT NULL, "record_id" bigint NOT NULL, "blob_id" bigint NOT NULL, "created_at" datetime(6) NOT NULL, CONSTRAINT "fk_rails_c3b3935057"
 FOREIGN KEY ("blob_id")
   REFERENCES "active_storage_blobs" ("id")
@@ -96,15 +101,17 @@ INSERT INTO active_storage_attachments VALUES(12,'photos','LegoSet',54,13,'2026-
 INSERT INTO active_storage_attachments VALUES(13,'photos','LegoSet',54,14,'2026-11-11 11:27:10.309115');
 INSERT INTO active_storage_attachments VALUES(14,'photos','LegoSet',55,15,'2026-11-11 11:51:00.702986');
 INSERT INTO active_storage_attachments VALUES(15,'photos','LegoSet',55,16,'2026-11-11 11:51:00.724320');
+INSERT INTO active_storage_attachments VALUES(16,'photos','LegoSet',57,17,'2026-11-27 13:32:36.517170');
+INSERT INTO active_storage_attachments VALUES(17,'photos','LegoSet',58,18,'2026-11-27 13:42:50.225452');
 CREATE TABLE IF NOT EXISTS "active_storage_variant_records" ("id" integer PRIMARY KEY AUTOINCREMENT NOT NULL, "blob_id" bigint NOT NULL, "variation_digest" varchar NOT NULL, CONSTRAINT "fk_rails_993965df05"
 FOREIGN KEY ("blob_id")
   REFERENCES "active_storage_blobs" ("id")
 );
 DELETE FROM sqlite_sequence;
-INSERT INTO sqlite_sequence VALUES('lego_sets',55);
+INSERT INTO sqlite_sequence VALUES('lego_sets',58);
 INSERT INTO sqlite_sequence VALUES('locations',9);
-INSERT INTO sqlite_sequence VALUES('active_storage_blobs',16);
-INSERT INTO sqlite_sequence VALUES('active_storage_attachments',15);
+INSERT INTO sqlite_sequence VALUES('active_storage_blobs',18);
+INSERT INTO sqlite_sequence VALUES('active_storage_attachments',17);
 CREATE INDEX "index_lego_sets_on_location_id" ON "lego_sets" ("location_id");
 CREATE UNIQUE INDEX "index_active_storage_blobs_on_key" ON "active_storage_blobs" ("key");
 CREATE INDEX "index_active_storage_attachments_on_blob_id" ON "active_storage_attachments" ("blob_id");
